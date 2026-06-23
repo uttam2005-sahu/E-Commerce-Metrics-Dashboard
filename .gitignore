@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.runtime/
+.env
+.DS_Store
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+backend/data/*.sqlite
+backend/data/*.sqlite-journal
+backend/server.out.log
+backend/server.err.log
